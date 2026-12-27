@@ -14,7 +14,12 @@ Also hosts the App Store–required legal pages referenced in the app:
 ├── privacy/index.html          # Privacy Policy (/privacy)
 ├── terms/index.html            # Terms of Use (/terms)
 └── images/
-    └── keepsake-preview.jpg    # App preview screenshot
+    ├── favicon.png
+    ├── icon.png
+    ├── poster-haworth.jpg      # Hero share poster screenshot
+    ├── place-haworth.jpg       # Place page screenshot
+    ├── places-feed.jpg         # Places feed screenshot
+    └── photos-grid.jpg         # Photos grid screenshot
 ```
 
 ## Local preview

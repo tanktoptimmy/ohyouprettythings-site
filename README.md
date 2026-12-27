@@ -16,7 +16,7 @@ Also hosts the App Store–required legal pages referenced in the app:
 └── images/
     ├── favicon.png
     ├── icon.png
-    ├── poster-haworth.jpg      # Hero share poster screenshot
+    ├── poster-grassington.jpg  # Hero share poster screenshot
     ├── place-haworth.jpg       # Place page screenshot
     ├── places-feed.jpg         # Places feed screenshot
     └── photos-grid.jpg         # Photos grid screenshot
